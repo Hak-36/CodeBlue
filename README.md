@@ -14,9 +14,9 @@
 </div>
 
 ---
-
-<div align="center">
-  <img src="r3-verify.png" width="400" /> | <img src="r3-success.png" width="400" />
+| Verification Screen | Success & Routing |
+| :---: | :---: |
+| <img src="Main/r1-verify.png" width="400" alt="Verify Screen" /> | <img src="Main/r3-success.png" width="400" alt="Success Screen" /> |
 </div>
 
 ---
