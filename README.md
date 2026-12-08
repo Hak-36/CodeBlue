@@ -55,6 +55,12 @@ At 2 AM, families waste critical hours driving from pharmacy to pharmacy looking
 | **Concurrency (Target)** | Firebase Firestore `runTransaction` | Guarantees atomic single-winner locking (ACID compliance). |
 | **Geospatial** | Haversine Formula / Leaflet | Calculates exact road distance and expands wave radiuses. |
 
+## 🏆 Hackathon Alignment
+*   **Theme 10: Agentic AI & Automation:** Autonomous state-machine driven wave dispatch.
+*   **Theme 09: Decision Intelligence:** Dynamic geospatial ranking using the Haversine formula.
+*   **SDG 3 (Good Health):** Reducing time-to-medicine in emergencies.
+*   **SDG 9 (Industry & Innovation):** Building resilient, zero-ERP digital infrastructure.
+
 ## 🚀 How to Run Locally
 ```bash
 # 1. Clone the repository
