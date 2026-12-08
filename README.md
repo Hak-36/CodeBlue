@@ -2,14 +2,26 @@
 
 # 🚑 CodeBlue: The Zero-Inventory Emergency Medicine Engine
 
-**At 2 AM, finding one medicine means visiting shops one by one. CodeBlue asks nearby pharmacies in expanding waves and locks exactly one.**
+**🔴 Live Prototype:** [https://codeblue-med.netlify.app/](https://codeblue-med.netlify.app/)
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-codeblue--med.netlify.app-00C853?style=for-the-badge&logo=netlify&logoColor=white)](https://codeblue-med.netlify.app/)
 [![PromptWars 2026](https://img.shields.io/badge/Built_for-PromptWars_2026-purple?style=for-the-badge)](https://github.com/Hak-36/CodeBlue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactjs.org/)
 
+*At 2 AM, finding one medicine means visiting shops one by one. CodeBlue asks nearby pharmacies in expanding waves and locks exactly one.*
+
 </div>
+
+---
+
+<div align="center">
+  <img src="r3-verify.png" width="45%" alt="Verify Screen" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="r3-success.png" width="45%" alt="Success Screen" />
+</div>
+
+---
 
 ## 📌 The Problem
 At 2 AM, families waste critical hours driving from pharmacy to pharmacy looking for life-saving medicine. Existing apps rely on "stale inventory databases" that independent chemists rarely update, or they only show stock for large chain stores. **The medicine is in the city, but nobody knows where.**
