@@ -16,9 +16,7 @@
 ---
 
 <div align="center">
-  <img src="r3-verify.png" width="45%" alt="Verify Screen" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="r3-success.png" width="45%" alt="Success Screen" />
+  <img src="r3-verify.png" width="400" /> | <img src="r3-success.png" width="400" />
 </div>
 
 ---
