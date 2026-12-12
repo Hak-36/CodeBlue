@@ -1,0 +1,18 @@
+{
+  "name": "CodeBlue — Emergency Medicine Dispatch",
+  "short_name": "CodeBlue",
+  "description": "Real-time emergency medicine dispatch and 15-minute pharmacy counter hold.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1E3A8A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
